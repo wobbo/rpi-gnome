@@ -10,7 +10,7 @@ Then start your Raspberry Pi. On first boot of a **_fresh_** Raspberry Pi OS **L
 
 
 ```bash
-wget -O install-gnome.sh https://wobbo.org/2026-08-17/install-gnome.sh
+wget -O install-gnome.sh https://wobbo.org/2026-10-27/install-gnome.sh
 chmod +x install-gnome.sh
 ./install-gnome.sh
 ```
